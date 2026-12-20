@@ -62,6 +62,7 @@ Discover a handpicked selection of essential tools to help you grow your busines
 - **[Slack](https://slack.com)**: Team communication and collaboration platform.  
 - **[Trello](https://trello.com)**: Task and project management boards.  
 - **[Notion](https://www.notion.so)**: All-in-one workspace for notes, tasks, and knowledge management.  
+- **[ReMynd](https://remyndai.com)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.  
 - **[Zoom](https://zoom.us)**: Video conferencing for teams and webinars.  
 - **[Miro](https://miro.com)**: Collaborative whiteboard for brainstorming and ideation.  
 
