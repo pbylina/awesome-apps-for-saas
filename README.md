@@ -55,6 +55,7 @@ Discover a handpicked selection of essential tools to help you grow your busines
 - **[Mailchimp](https://mailchimp.com)**: Email marketing and automation for customer engagement.  
 - **[ActiveCampaign](https://www.activecampaign.com)**: CRM and marketing automation for SaaS.  
 - **[Drip](https://www.drip.com)**: E-commerce CRM with marketing automation features.  
+- **[Autotouch AI](https://www.autotouch.ai)**: AI-first B2B sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences (email, LinkedIn, 6-line AI dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP.  
 
 ---
 
